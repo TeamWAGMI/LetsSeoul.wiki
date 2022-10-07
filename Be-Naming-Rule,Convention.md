@@ -1,7 +1,7 @@
 # Letsseoul Naming Convention
 
 ## 네이밍 스타일
-  인텔리제이의 코드 스타일 기능을 이용 하나씩 맞춰 가기로했다. 구글 자바 네이밍 컨벤션과 JPA 네이밍 컨벤션을 참고하여 진행하게 될것같다.
+  인텔리제이의 코드 스타일 기능을 이용 하나씩 맞춰 가기로했다. 구글 자바 네이밍 컨벤션(https://github.com/JunHoPark93/google-java-styleguide)과 JPA 네이밍 컨벤션을 참고하여 진행하게 될것같다.
   https://sslblog.tistory.com/190   
   인텔리제이 코드스타일 기능을 찾아 블로깅을 해주신 정수님에게 무한한 감사와 영광을..
 
